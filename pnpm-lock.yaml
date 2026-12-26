@@ -196,6 +196,9 @@ importers:
         specifier: ^0.5.0
         version: 0.5.0
     devDependencies:
+      '@cto.af/ncurc':
+        specifier: ^0.0.3
+        version: 0.0.3
       '@peggyjs/eslint-config':
         specifier: ^6.0.19
         version: 6.0.19(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)
@@ -313,6 +316,10 @@ packages:
     engines: {node: '>=20.19.0'}
     peerDependencies:
       postcss-selector-parser: ^7.1.1
+
+  '@cto.af/ncurc@0.0.3':
+    resolution: {integrity: sha512-b+QROEHt/5Y3MhG8abgjIDw++7mWvPdVmijCFkA/B+L4l1tVICZEAoyCIRocGA1pRel7RTN8v7mPFtlqlDxv5g==}
+    engines: {node: '>=22'}
 
   '@decimalturn/toml-patch@3.3.6':
     resolution: {integrity: sha512-x73HVxlKdeiM7bXkMbnfx/DrT8+T2Yao8YDLBTv+k/YlhBJFad+FbbX5olzjwveqUTyA2doJiUZXy7yI3V+QPg==}
@@ -1252,8 +1259,8 @@ packages:
     peerDependencies:
       putout: '>=40'
 
-  '@putout/printer@18.59.7':
-    resolution: {integrity: sha512-11i3gwJ6skdkNHdmVsvKt8IIMabmzNu4FSVbgTG4jWv4658Ad4iBQrDXoMsi1m0jZJuNn8DROUDWZ6CndaQO/Q==}
+  '@putout/printer@18.60.0':
+    resolution: {integrity: sha512-vNA0y28eYbNzKBIV4EU0lbA36I9KO0y0VFoCExH/IZAggWXE5d77bWJoJZW5+eZjPXjm0lzIKPuqbQ4u/I+6dw==}
     engines: {node: '>=22.13'}
 
   '@putout/processor-css@13.3.2':
@@ -3192,6 +3199,8 @@ snapshots:
     dependencies:
       postcss-selector-parser: 7.2.1
 
+  '@cto.af/ncurc@0.0.3': {}
+
   '@decimalturn/toml-patch@3.3.6': {}
 
   '@escover/converter-istanbul@1.0.5':
@@ -3442,7 +3451,7 @@ snapshots:
     dependencies:
       '@putout/babel': 5.10.9
       '@putout/operator-watermark': 1.0.1
-      '@putout/printer': 18.59.7
+      '@putout/printer': 18.60.0
       align-spaces: 3.0.0
       estree-to-babel: 12.0.1
       nano-memoize: 3.0.16
@@ -4091,7 +4100,7 @@ snapshots:
     dependencies:
       putout: 42.32.1(supports-color@7.2.0)
 
-  '@putout/printer@18.59.7':
+  '@putout/printer@18.60.0':
     dependencies:
       '@putout/babel': 5.10.9
       '@putout/compare': 19.9.0
@@ -4926,7 +4935,7 @@ snapshots:
       '@putout/plugin-declare': 8.6.1(putout@42.32.1(supports-color@7.2.0))
       '@putout/plugin-logical-expressions': 9.4.0(putout@42.32.1(supports-color@7.2.0))
       '@putout/plugin-try-catch': 8.5.0(putout@42.32.1(supports-color@7.2.0))
-      '@putout/printer': 18.59.7
+      '@putout/printer': 18.60.0
       acorn: 8.19.2
       acorn-loose: 8.5.2
       acorn-typescript: 1.4.13(acorn@8.19.2)
@@ -4943,7 +4952,7 @@ snapshots:
     dependencies:
       '@putout/babel': 5.10.9
       '@putout/operator-json': 3.10.0
-      '@putout/printer': 18.59.7
+      '@putout/printer': 18.60.0
       '@putout/type-checker': 1.0.1
       redstd: 1.1.0
       remark-frontmatter: 5.0.0(supports-color@7.2.0)
@@ -4957,7 +4966,7 @@ snapshots:
     dependencies:
       '@putout/babel': 5.10.9
       '@putout/operator-json': 3.10.0
-      '@putout/printer': 18.59.7
+      '@putout/printer': 18.60.0
       css-tree: 3.2.1
       redstd: 1.1.0
 
