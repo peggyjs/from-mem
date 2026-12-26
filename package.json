@@ -33,6 +33,7 @@
     "verkit": "^0.5.0"
   },
   "devDependencies": {
+    "@cto.af/ncurc": "^0.0.3",
     "@peggyjs/eslint-config": "^6.0.19",
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.1.2",
